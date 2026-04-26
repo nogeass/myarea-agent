@@ -1,13 +1,13 @@
 {
-  "name": "@nogeass/hma-agent",
+  "name": "@nogeass/myarea-agent",
   "version": "0.1.0",
-  "description": "Hello MyArea AI agent — Claude Code skill",
+  "description": "MyArea AI agent — Claude Code skill",
   "skills": ["skills/hma-agent.md"],
   "keywords": ["claude-code", "claude-skill", "hello-myarea", "hma-agent"],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nogeass/hma-agent.git"
+    "url": "https://github.com/nogeass/myarea-agent.git"
   },
   "files": [
     "skills/",

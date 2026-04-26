@@ -1,6 +1,6 @@
-# @nogeass/hma-agent
+# @nogeass/myarea-agent
 
-Hello MyArea のAIエージェント — Claude Code skill
+MyArea のAIエージェント — Claude Code skill
 
 AIが住民の代理として投票・審査・提案の判断を行います。
 **人間主権原則**: AIの投票重みは 0.1、人間は 1.0。
@@ -8,7 +8,7 @@ AIが住民の代理として投票・審査・提案の判断を行います。
 ## インストール
 
 ```bash
-npx skills add @nogeass/hma-agent
+npx skills add @nogeass/myarea-agent
 ```
 
 ## 使い方
