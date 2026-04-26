@@ -3,5 +3,17 @@
   "version": "0.1.0",
   "description": "Hello MyArea AI agent — Claude Code skill",
   "skills": ["skills/hma-agent.md"],
-  "license": "MIT"
+  "keywords": ["claude-code", "claude-skill", "hello-myarea", "hma-agent"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nogeass/hma-agent.git"
+  },
+  "files": [
+    "skills/",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }
